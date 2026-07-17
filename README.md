@@ -1,18 +1,82 @@
-# React + Vite
-# Live Demo
+# 📝 To-Do List App
 
-https://to-do-list-app-abu.vercel.app
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and responsive To-Do List application built with **React** and **Vite**. It helps users manage daily tasks with a simple and intuitive interface.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://to-do-list-app-abu.vercel.app
 
-## React Compiler
+## 📸 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> Add a screenshot of your app here.
 
-## Expanding the ESLint configuration
+Example:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![To-Do App Screenshot](./src/assets/screenshot.png)
+
+## ✨ Features
+
+- ➕ Add new tasks
+- ✏️ Edit existing tasks
+- ❌ Delete tasks
+- ✅ Mark individual tasks as completed
+- 🎯 Mark all tasks as completed
+- 💾 Saves tasks using Local Storage
+- 📱 Responsive design
+
+## 🛠️ Built With
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS
+
+## 📂 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/abubacker8593/TO-DO-LIST-APP.git
+```
+
+Go to the project folder:
+
+```bash
+cd TO-DO-LIST-APP
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📦 Build
+
+```bash
+npm run build
+```
+
+## 🎯 Future Improvements
+
+- 🌙 Dark Mode
+- 📅 Due Dates
+- 🔍 Search Tasks
+- 🏷️ Task Categories
+- ☁️ Cloud Sync
+
+## 👨‍💻 Author
+
+**Abubacker**
+
+GitHub: https://github.com/abubacker8593
+
+---
+
+⭐ If you found this project helpful, consider giving it a star!
