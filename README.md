@@ -9,6 +9,10 @@ A clean and responsive To-Do List application built with **React** and **Vite**.
 ## 📸 Preview
 
 > Add a screenshot of your app here.
+> <img width="949" height="470" alt="image" src="https://github.com/user-attachments/assets/1c1b3f50-1588-457a-8076-6d7fe6030639" />
+<img width="959" height="478" alt="image" src="https://github.com/user-attachments/assets/8c1f0ab8-24b2-4504-94dd-a066c74e7ac7" />
+
+
 
 Example:
 
