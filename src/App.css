@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.todoimg{
+    width: 270px;
+    z-index: 10;
+}
